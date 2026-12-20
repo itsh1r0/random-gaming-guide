@@ -156,7 +156,7 @@ In detail, both FSR and DLSS follow the same concept: render 3D scenes at a lowe
 | Performance | 2x per dimension, 4x area.| 1920x1080 | 960x540 |
 | Balanced | 1.7x per dimension, 2.89x area. | 1920x1080 | 1129x635 |
 | Quality | 1.5x per dimension, 2.25x area. | 1920x1080 | 1280x720 |
-| DLAA for DLSS / Native AA for FSR3 | 1x. This setting still upscales your game, but doesn't render it at lowres (input frame and output frame have the same resolution). | 1920x1080 | 1920x1080 |
+| DLAA for DLSS / Native AA for FSR3 | 1x. This setting still upscales your game, but doesn't render it at lowres (input frame and output frame have the same resolution). Basically just pure Anti-Aliasing. | 1920x1080 | 1920x1080 |
 
 If you can, use **DLAA** or **Native AA** for the best visual quality, or **Quality** on DLSS. On FSR3, don't, stick with Native AA, 'cause the artifacts (visual glitches like shimmering edges, pixelation, or ghosting when things move) are very clear even on Quality, unless your GPU is choking.
 
