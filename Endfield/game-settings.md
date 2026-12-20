@@ -1,47 +1,47 @@
-_Content in this guide is based on this video. Plz watch it if you find this guide useful. Most image in this guide are from his video._
+_Content in this guide is based on this video. Plz watch it if you find this guide useful. Most images in this guide are from his video._
 
 [ARKNIGHTS ENDFIELD Optimization by DanteKOG.](https://youtu.be/ifHLwkyzbbI)
 
-_To fully optimize settings based on your need, I recommend skipping the **Graphic Quality** preset and jump straight to other settings. Even though you're the kind of player who doesn't care and just use preset, don't go **Very High** or **Max Settings**. Nowaday games really don't actually optimize for that, both performance and visual. Stay at **High** because there're really small differences in visual, but big differences in performance._
+_To fully optimize settings based on your needs, I recommend skipping the **Graphic Quality** preset and jumping straight to the individual settings. Even if you're the kind of player who doesn't care and just uses presets, don't go for **Very High** or **Max Settings**. Games nowadays aren't really optimized for them, both in terms of performance and visuals. Stay at **High** because the visual difference is very small, while the performance difference is huge._
 
 .
 ## Resolution & FPS settings
 
-I don't think I need to explain these much. Higher Resolution result in lower FPS, but native resolution means less input latency (on paper) because of skipping scaling stuff. I personally recommend leave it at default, meaning native resolution for best quality, unless your GPU can't keep it up. 
+I don't think I need to explain these much. Higher Resolution results in lower FPS, but native resolution means less input latency (on paper) because it skips scaling stuff. I personally recommend leaving it at default, meaning native resolution for the best quality, unless your GPU can't keep up.
 
-If you play the game in Window mode, firstly why? Secondly, resolution now only apply to the size of game windows, so nothing change in term of input latency (again, on paper). 
+If you play the game in Windowed mode, firstly why? Secondly, resolution now only applies to the size of the game window, so nothing changes in terms of input latency (again, on paper).
 
-In case you still wanna play fullscreen with lower resolution, you can either lower it (obviously) or check out the **Upscale & Frame Gen** section.
+In case you still wanna play fullscreen at lower resolution, you can either lower it (obviously) or check out the **Upscale & Frame Gen** section.
 
-FPS setting control the maximum fps the game can render (duh). Tbh you don't actually need more than 120fps in a Gacha game like Endfield, but it's up to your preference. If your need more or advance settings for FPS, go [**Advanced Settings**](./advance-tweak.md) guide.
+The FPS setting controls the maximum FPS the game can render (duh). Tbh you don't actually need more than 120 FPS in a gacha game like Endfield, but it's up to your preference. If you need more or advanced settings for FPS, check out the [**Advanced Settings**](./advance-tweak.md) guide.
 
 .
 ## Effect Quality
 
-**Global Effect Quality** control how much detail of environment effect like the the _Speed-boost Vortex_, or the flying stone effect around _Temporary Energy Alluvium_. It also apllied to the detail of controlled OP skill effect.
+**Global Effect Quality** controls the level of detail for environmental effects like the _Speed-boost Vortex_, or the flying stone effect around _Temporary Energy Alluvium_. It also applies to the skill effects of the OP you're currently controlling.
 
 | High | Low |
 | --- | --- |
 | ![](./assets/high-setting-1.png) | ![](./assets/low-setting-1.png) |
 | ![](./assets/high-setting-2.png) | ![](./assets/low-setting-2.png) |
 
-**Teammate Skill Effect Quality** is basically the same, but applied only to non-controlled OP skill effect. **Teammate Skill Effect Opacity** control how transparent the skill effects being rendered. I personally set it to `1.0`, but if you can't see anything in combat-intensive situation, lower it, it's up to your preference.
+**Teammate Skill Effect Quality** is basically the same, but applies only to non-controlled OP skill effects. **Teammate Skill Effect Opacity** controls how transparent the rendered skill effects are. I personally set it to `1.0`, but if you can't see anything in combat-intensive situations, lower it, it's up to your preference.
 
-_Note:_ **Teammate Skill Effect Quality** can't be set to higher option than **Global Effect Quality**.
+_Note:_ **Teammate Skill Effect Quality** can't be set higher than **Global Effect Quality**.
 
 .
 ## VSync
 
-Let's be real, **VSync** or not, it's mostly up to you. **Vsync ON** meaning no screen tearing with a small trade off of input latency (though it's really small, almost negligible in Gacha games.)
+Let's be real, **VSync** or not, it's mostly up to you. **VSync ON** means no screen tearing, with a small trade-off in input latency (though it's really small, almost negligible in Gacha games).
 
-Also, normally **VSync ON** meaning the game will try to push FPS to reach the same number with your monitor's refresh rate, ignore **FPS** setting. I have 120 monitor so I'm not sure how the game handle it on 144 or non-60-multiply number, but in mycase when I set **FPS** to 60 with **Vsync ON**, the game run at exactly 60. PR to change this section if you know how it works.
+Also, normally **VSync ON** means the game will try to push FPS to match your monitor's refresh rate, ignoring the **FPS** setting. I have a 120Hz monitor, so I'm not sure how the game handles it on 144Hz or other non-multiples of 60, but in my case, when I set **FPS** to 60 with **VSync ON**, the game runs at exactly 60. Feel free to open a PR to update this section if you know how it works.
 
 .
 ## Shadow Quality
 
-This setting apply to the shadow resolution. Higher option mean more detail shadow. That also means lower option = more flicker in case there are moving shadow (most noticable is leaves shadow).
+This setting controls the shadow resolution. Higher options mean more detailed shadows. That also means lower options = more flickering when there are moving shadows (most noticeable with leaf shadows).
 
-Also, High option retains character shadow at high distance (which mostly unnoticable).
+Also, the High option retains character shadows at long distances (which is mostly unnoticeable).
 
 | High | Low |
 | --- | --- |
@@ -54,39 +54,39 @@ Also, High option retains character shadow at high distance (which mostly unnoti
 .
 ## Texture Quality
 
-This setting **ONLY APPLY TO CHARACTER TEXTURE**, most noticable is clothing texture. It doesn't apply to enviromental texture like walls, terrain or texture of objects. So set it based on your VRAM.
+This setting **ONLY APPLIES TO CHARACTER TEXTURES**, most noticeably clothing textures. It doesn't apply to environmental textures like walls, terrain, or object textures. So set it based on your VRAM.
 
 .
 ## Volumetric Fog & Cloud
 
-**JUST SET VOLUMETRIC FOG TO LOW OR VERY LOW.** Very few place where you can spot the differences between High, Medium or Low setting (which I really doubt you can even find a place like that). And realistically, shouldn't go higher because this is one of the most performance-impact setting.
+**JUST SET VOLUMETRIC FOG TO LOW OR VERY LOW.** There are very few places where you can spot the difference between High, Medium, or Low (and I really doubt you can even find a place like that). Realistically, you shouldn't go higher because this is one of the most performance-heavy settings.
 
 | Low | OFF |
 | --- | --- |
 | ![](./assets/high-setting-5.png) | ![](./assets/low-setting-5.png) |
 
-As for the cloud, **Straight up Very Low**. It's apply to... the cloud. Yes, I dont think you even remember Endfield sky have cloud =))), and maybe think it's just a sky map or flat texture. Also, all options are basically the same for me, cant tell the differences. And normally you will, 100%, did look at the sky long enough to tell.
+As for the Cloud, **straight up Very Low**. It applies to... the clouds. Yes, I don't think you even remember Endfield's sky has clouds =))), and maybe thought it was just a sky map or flat texture. Also, all options look basically the same to me, I can't tell the difference. And normally, you definitely won't stare at the sky long enough to notice anyway.
 
 .
 ## Anisotropic Sampling
 
-Check the image for easiest understand, lower setting on the left, higher setting on the right.
+Check the image for the easiest way to understand, lower setting on the left, higher setting on the right.
 
 ![](./assets/af_sample.png)
 
-Normally this setting have almost zero penalty in performance. But in case your GPU is already running at high usage or your setup is weird enough that it can cause performance penalty (like me lol), maybe try lower it a bit.
+Normally this setting has almost zero performance penalty. But in case your GPU is already running at high usage or your setup is weird enough that it causes performance hit (like mine lol), maybe try lowering it a bit.
 
 .
 ## Ambient Occlusion
 
-This setting give objects dark, soft shadow around corner to increase the depth of scene. Kinda hard to find a clear sample to demostrate ingame so check out the image below. Med or Very Low (visually, High = Med and Low = Very Low).
+This setting gives objects dark, soft shadows around corners to add depth to the scene. Kinda hard to find a clear sample to demonstrate ingame, so check out the image below. Go with Med or Very Low (visually, High = Med and Low = Very Low).
 
 ![](./assets/ao_comparison.jpg)
 
 .
 ## Scene Detail
 
-Kinda confusing name, but High setting give you better model of object and terrain (more polygons, hence more "detail" i guess).
+Kinda confusing name, but High setting gives you better models of objects and terrain (more polygons, hence more "detail" I guess).
 
 | High | Low |
 | --- | --- |
@@ -100,51 +100,51 @@ Kinda confusing name, but High setting give you better model of object and terra
 .
 ## Vegetation Density
 
-Control the density of foliages. Visually you can see the ground have a little less grass, but the game still render pretty much that it still look really good.
+Controls foliage density. Visually, you can see the ground has a little less grass, but the game still renders enough that it still looks really good.
 
-And seem like trees still have that many leaves (_I don't count, so don't ask me_).
+And it seems like trees still have just as many leaves (_I didn't count, so don't ask me_).
 
-A little performance boost btw.
+Gives a little performance boost, btw.
 
 | High | Low |
 | --- | --- |
 | ![](./assets/high-setting-7.png) | ![](./assets/low-setting-7.png) |
 
 .
-## Chromatic Aberration.
+## Chromatic Aberration
 
-If you have it ON, firstly why? Secondly, do you even tell the differences?
+If you have it ON, firstly why? Secondly, can you even tell the difference?
 
-In short, the setting gave you the effect look like it was shot through a camera lens, that the lens doesn't focus all color to the same point, results in *blue*, *red* or *green* line around objects.
+In short, this setting gives you an effect that looks like it was shot through a camera lens that doesn't focus all colors onto the same point, resulting in *red*,*blue*, or *green* lines around objects.
 
-The picture below show what it looks like. Left = ON, Right = OFF. But note that the game apply this effect very low so you mostly can't even spot it.
+The picture below shows what it looks like. Left = ON, Right = OFF. Note that the game applies this effect very subtly, so you mostly can't even spot it.
 
 ![](./assets/ca_sample.png)
 
 .
-## Screen Space Reflection.
+## Screen Space Reflection
 
-Another setting that can straight-up lower your FPS 2 digits. But unlike the **Volumetric Fog** which you can hardly tell, this setting actually give you clear visual. **Very High** give you clear surface reflection, and the lower it go, the more blurry. OFF is... OFF :V
+Another setting that can straight-up drop your FPS by double digits. But unlike **Volumetric Fog**, where you can hardly tell, this setting actually gives you a clear visual upgrade. **Very High** gives you crisp surface reflections, and the lower it goes, the blurrier it gets. OFF is... OFF :V
 
 ![](./assets/reflection.png)
 
 .
-## Upscale & Frame Gen (Yapping alerted).
+## Upscale & Frame Gen (Yapping alert)
 
 This section covers 4 options.
 
-**Image Enhancement:** You have TAAU, AMD FSR3 and NVIDIA DLSS.
-- **TAAU** is Temporal Anti-Aliasing + Upscaling. It works fine, run on any GPU nowaday (if your machine can't even run TAA, it won't be able to open the game in the first place). The highest FPS between these 3, but have blurry side-effect that really annoying for some people (like me).
+**Image Enhancement:** You have TAAU, AMD FSR3, and NVIDIA DLSS.
+- **TAAU** is Temporal Anti-Aliasing + Upscaling. It works fine and runs on any GPU nowadays (if your machine can't even run TAA, it won't be able to open the game in the first place). It gives the highest FPS of the 3, but has a blurry side effect that's really annoying for some people (like me).
 
-- **AMD FSR3, a.k.a AMD FidelityFX™ Super Resolution 3** is the open-source upscale method developed by AMD. A misunderstanding people often have is that you can't use FSR if your GPU is not AMD. **NO, AMD FSR3 CAN RUN ON ALMOST ANY GPU NOWADAY, EVEN INTEL INTEGRATED GPU** _(we don't talk about FSR4, not 4.5, which can only run on RX9000 series)_. Real limitation here is your GPU raw power. Middle ground in both FPS and visual quality.
+- **AMD FSR3, a.k.a. AMD FidelityFX™ Super Resolution 3**, is the open-source upscaling method developed by AMD. A common misunderstanding is that you can't use FSR if your GPU isn't AMD. **NO, AMD FSR3 CAN RUN ON ALMOST ANY GPU NOWADAYS, EVEN INTEL INTEGRATED GPUs** _(we don't talk about FSR4, which can only run on the RX 9000 series, except 4.5 can run on RX 6000 series and newer)_. The real limitation here is your GPU's raw power. It's the middle ground in both FPS and visual quality.
 
-- **NVIDIA DLSS** is the one that I think people heard about very often. Unlike FSR, DLSS can only run on NVIDIA GPU, mostly on RTX 2000 series and newer. The game use DLSS4, which, in term of quality, it's better than both FSR3 and TAAU (the latter is quite obvious). But as I said, it only works on NVIDIA GPU, and have higher FPS impact than 2 others. VRAM is also a problem 'cause even if you have NVIDIA GPU, but only have 4GB VRAM, you can't use DLSS. There's a trick to turn it back on when the game still around 1.0 or 1.1, but the game will shutter asf after just 10 minutes, and now you can't use this trick anymore.
+- **NVIDIA DLSS** is the one that I think people hear about most often. Unlike FSR, DLSS can only run on NVIDIA GPUs, specifically RTX 2000 series and newer. The game uses DLSS 4, which, in terms of quality, is better than both FSR3 and TAAU (the latter is quite obvious). But as I said, it only works on NVIDIA GPUs, and has a higher FPS impact than the other two. VRAM is also a problem, 'cause even if you have an NVIDIA GPU, if you only have 4GB VRAM, you can't use DLSS. There was a trick to turn it back on when the game was still around 1.0 or 1.1, but the game would stutter asf after just 10 minutes, and now you can't use that trick anymore.
 
 When you select **AMD FSR3** or **NVIDIA DLSS**, you unlock 2 other options:
 
-**Super Resolution Mode** control how the upscale work. Unlike other setting where you go higher (in position), better the quality, this setting, the lower, the better visual.
+**Super Resolution Mode** controls how the upscaling works. Unlike other settings where going higher in the list means better quality, for this setting, the lower it is, the better the visuals.
 
-In detail, both FSR and DLSS follow a concept: render 3D in lower resolution, and use AI or any algorithm to upscale it realtime. So the **Super Resolution Mode** exactly control what resolution the game render BEFORE upscale. My laptop is using 3050 with only 4GB VRAM so I can't enable DLSS to check the label, but the setting is quite the same.
+In detail, both FSR and DLSS follow the same concept: render 3D scenes at a lower resolution, and use AI or algorithms to upscale them in real time. So **Super Resolution Mode** controls the resolution the game renders at BEFORE upscaling. My laptop uses a 3050 with only 4GB VRAM, so I can't enable DLSS to check the exact label, but the settings are pretty much the same.
 
 | Setting | Scaling Factor | Resolution Setting | Render Resolution before upscale |
 | --- | --- | --- | --- |
@@ -152,22 +152,22 @@ In detail, both FSR and DLSS follow a concept: render 3D in lower resolution, an
 | Performance | 2x per dimension, 4x area.| 1920x1080 | 960x540 |
 | Balanced | 1.7x per dimension, 2.89x area. | 1920x1080 | 1129x635 |
 | Quality | 1.5x per dimension, 2.25x area. | 1920x1080 | 1280x720 |
-| DLAA for DLSS / Native AA for FSR3 | 1x. This setting still upscale you game, but doesn't render the game at lowres (input frame and output frame have same resolution). | 1920x1080 | 1920x1080 |
+| DLAA for DLSS / Native AA for FSR3 | 1x. This setting still upscales your game, but doesn't render it at lowres (input frame and output frame have the same resolution). | 1920x1080 | 1920x1080 |
 
-If you can, use **DLAA** or **Native AA** for best visual quality, or **Quality** on DLSS. On FSR3, don't, stick with Native AA, 'cause the artifacts are very clear (visual glitches like ghosting, shimmering, or flickering edges), even with Quality option, unless your GPU is choking.
+If you can, use **DLAA** or **Native AA** for the best visual quality, or **Quality** on DLSS. On FSR3, don't, stick with Native AA, 'cause the artifacts are very clear even on Quality, unless your GPU is choking.
 
-**Sharpening** only appear when using FSR3 or DLSS, and that why you should use atleast FSR3 if possible. Set it around `0.3`~`0.5` can further increase the visual without hurting your FPS, as it remove the blurry side effect of upscaling (yes, even with Native AA or DLAA, it's still blurry a little bit).
+**Sharpening** only appears when using FSR3 or DLSS, and that's why you should use at least FSR3 if possible. Setting it around `0.3`~`0.5` can further improve the visuals without hurting your FPS, as it removes the blurry side effect of upscaling (yes, even with Native AA or DLAA, it's still a little bit blurry).
 
-As for **Frame Generation**, it's mostly up to you. If you want even more FPS without hurting visual(?), turn it on, but accept the fact there will be artifacts, and very noticable input latency (the latter is depended on your actual hardware, but the latency will still present.)
+As for **Frame Generation**, it's mostly up to you. If you want even more FPS without hurting visuals(?), turn it on, but accept the fact that there will be artifacts and very noticeable input latency (the latter depends on your actual hardware, though some latency will still be present).
 
 .
-## NVIDIA Reflex Low Latency.
+## NVIDIA Reflex Low Latency
 
-If you have this setting, set it to ON, 'cause it will help reduce input latency overall. **DON'T SELECTED ON + ENHANCED** because the Enhanced option will force your GPU go full load all the time, increase temp + fan noise, tanking your FPS without any noticable latency improve.
+If you have this setting, set it to ON, 'cause it helps reduce overall input latency. **DON'T SELECT ON + ENHANCED** because the Enhanced option forces your GPU to run at full load all the time, increasing temps and fan noise while tanking your FPS without any noticeable latency improvement.
 
 .
 ## Contact Shadows
 
-Add shadows to foliage and some terrain object.
+Adds shadows to foliage and some terrain objects.
 
 ![](./assets/cshadows.png)
