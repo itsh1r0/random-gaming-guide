@@ -1,6 +1,11 @@
 These are some advanced tweaks I found online, along with a few I figured out myself.
 
 .
+## Linux-specific Troubleshooting
+
+[Linux troubleshooting guide AKE](https://app.notion.com/p/Linux-troubleshooting-guide-AKE-38c2fce68dc6804fa5adfee39620b442) - maintained by Xomori (@mortem_aeternux) in [#tech-support](https://discord.com/channels/950244160684834837/956086683571462154)
+
+.
 ## Unlimited FPS
 
 _Really? Why? Also, use at your own risk._
@@ -45,3 +50,30 @@ Then restart Steam and change to DW-Proton in **Compatibility** Tab:
 In case you're using Lutris, change it under **Wine Version** (recommend to apply to both GRYPHLINK Launcher and the game itself, if you split them into 2 entries):
 
 ![](./assets/lutris-runner.png)
+
+.
+## Useful Proton Variables (Linux-specific)
+
+*I assume you use DW-Proton. Thanks to Xomori (@mortem_aeternux) in [#tech-support](https://discord.com/channels/950244160684834837/956086683571462154) for most of these.*
+
+- **PROTON_FSR4_UPGRADE=1**: Automatically download amdxcffx64.dll and upgrade games with FSR 3.1 to use FSR 4. For RX 9000 series only.
+
+- **PROTON_FSR4_INDICATOR=1**: Enable the FSR4 watermark at the top left portion of the screen (if FSR4 is active).
+
+- **PROTON_DLSS_UPGRADE=1**: Automatically download and use newer versions of nvngx_dlss(d|g).dll DLLs.
+
+- **PROTON_ENABLE_WAYLAND=1**: Enable native Wayland support. Reduce latency, but lose Steam Overlay on Steam version.
+
+- **PROTON_DXVK_LOWLATENCY=1**: Improve game responsiveness and input lag.
+
+- **DXVK_NVAPI_VKREFLEX=1**: Enable NVIDIA Reflex support in games using Vulkan.
+
+- **PROTON_HIDE_NVIDIA_GPU=0**: Forces Proton to report your NVIDIA GPU, instead of being report as AMD GPUs. 
+
+- **PROTON_LOG=1**: Enable debug logging for troubleshooting.
+
+- **PROTON_DISCORD_BRIDGE**: Allows games to be seen for discord compatibility.
+
+- **WINE_ENABLE_TIMEOUT_FIX=1**: DW-Proton specific, enables a fix for setups struggling to launch GI/ZZZ due to connection issues (May useful for Endfield).
+
+- **WINE_USE_TAKE_FOCUS=1**: DW-Proton specific, enables a fix for games dropping inputs after alt-tab.
