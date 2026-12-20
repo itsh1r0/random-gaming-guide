@@ -20,7 +20,7 @@ These changes need to be re-applied after major updates.
 
 **Revert changes:** Run a file integrity check in the launcher or on Steam.
 
-**Linux:** Use MangoHud to set VSync mode to Mailbox if VSync is force enabled (mostly happens when you enable FreeSync).
+**Linux:** Use MangoHud to set VSync mode to Mailbox (vsync=2) if VSync is force enabled (mostly happens when you enable FreeSync).
 
 .
 ## Perfect Frame Pacing (Flat Frametime)
