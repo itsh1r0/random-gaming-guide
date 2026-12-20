@@ -70,7 +70,7 @@ As for the Cloud, **straight up Very Low**. It applies to... the clouds. Yes, I 
 .
 ## Anisotropic Sampling
 
-Check the image for the easiest way to understand, lower setting on the left, higher setting on the right.
+Check the image for the easiest way to understand, lower setting on the left, higher setting on the right. Look at the ground textures further away at a slanted angle: the left side looks noticeably blurrier/muddier, while the right side stays much sharper.
 
 ![](./assets/af_sample.png)
 
@@ -79,7 +79,9 @@ Normally this setting has almost zero performance penalty. But in case your GPU 
 .
 ## Ambient Occlusion
 
-This setting gives objects dark, soft shadows around corners to add depth to the scene. Kinda hard to find a clear sample to demonstrate ingame, so check out the image below. Go with Med or Very Low (visually, High = Med and Low = Very Low).
+This setting gives objects dark, soft shadows around corners to add depth to the scene. Kinda hard to find a clear sample to demonstrate ingame, so check out the image below.
+
+I recommend setting it to **Med** or **Very Low** (visually, High = Med and Low = Very Low). **Very Low** saves a bit of performance if you're struggling with FPS, while **Med** is usually worth it for the extra depth without hitting your GPU as hard as High.
 
 ![](./assets/ao_comparison.jpg)
 
@@ -96,6 +98,8 @@ Kinda confusing name, but High setting gives you better models of objects and te
 ## Ambient Detail
 
 **NO VISUAL CHANGE OR PERFORMANCE GAIN/PENALTY AT ALL.**
+
+In theory, this controls small extra details in the environment, like distant props or minor decorative objects. But as of right now, I couldn't spot any visual difference or FPS change at all. Just leave it at **Low** (or whatever default you like) until it actually does something.
 
 .
 ## Vegetation Density
@@ -142,7 +146,7 @@ This section covers 4 options.
 
 When you select **AMD FSR3** or **NVIDIA DLSS**, you unlock 2 other options:
 
-**Super Resolution Mode** controls how the upscaling works. Unlike other settings where going higher in the list means better quality, for this setting, the lower it is, the better the visuals.
+**Super Resolution Mode** controls how the upscaling works. Unlike other settings where going higher means better quality, here the **further down the list you go, the sharper the image gets**, and the lower your FPS will be.
 
 In detail, both FSR and DLSS follow the same concept: render 3D scenes at a lower resolution, and use AI or algorithms to upscale them in real time. So **Super Resolution Mode** controls the resolution the game renders at BEFORE upscaling. My laptop uses a 3050 with only 4GB VRAM, so I can't enable DLSS to check the exact label, but the settings are pretty much the same.
 
@@ -154,7 +158,7 @@ In detail, both FSR and DLSS follow the same concept: render 3D scenes at a lowe
 | Quality | 1.5x per dimension, 2.25x area. | 1920x1080 | 1280x720 |
 | DLAA for DLSS / Native AA for FSR3 | 1x. This setting still upscales your game, but doesn't render it at lowres (input frame and output frame have the same resolution). | 1920x1080 | 1920x1080 |
 
-If you can, use **DLAA** or **Native AA** for the best visual quality, or **Quality** on DLSS. On FSR3, don't, stick with Native AA, 'cause the artifacts are very clear even on Quality, unless your GPU is choking.
+If you can, use **DLAA** or **Native AA** for the best visual quality, or **Quality** on DLSS. On FSR3, don't, stick with Native AA, 'cause the artifacts (visual glitches like shimmering edges, pixelation, or ghosting when things move) are very clear even on Quality, unless your GPU is choking.
 
 **Sharpening** only appears when using FSR3 or DLSS, and that's why you should use at least FSR3 if possible. Setting it around `0.3`~`0.5` can further improve the visuals without hurting your FPS, as it removes the blurry side effect of upscaling (yes, even with Native AA or DLAA, it's still a little bit blurry).
 
@@ -168,6 +172,6 @@ If you have this setting, set it to ON, 'cause it helps reduce overall input lat
 .
 ## Contact Shadows
 
-Adds shadows to foliage and some terrain objects.
+It adds subtle depth where small objects meet the ground, so scenes look a bit less "flat." The performance hit is usually pretty small, leave it **ON** for better visuals, or turn it **OFF** if you're trying to squeeze out every last bit of FPS.
 
 ![](./assets/cshadows.png)
