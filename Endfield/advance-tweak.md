@@ -42,6 +42,6 @@ Then restart Steam and change to DW-Proton in **Compatibility** Tab:
 
 ![](./assets/compatibility.png)
 
-n case you're using Lutris, change it under **Wine Version** (recommend to apply to both GRYPHLINK Launcher and the game itself, if you split them into 2 entries):
+In case you're using Lutris, change it under **Wine Version** (recommend to apply to both GRYPHLINK Launcher and the game itself, if you split them into 2 entries):
 
 ![](./assets/lutris-runner.png)
