@@ -119,7 +119,7 @@ Gives a little performance boost, btw.
 
 If you have it ON, firstly why? Secondly, can you even tell the difference?
 
-In short, this setting gives you an effect that looks like it was shot through a camera lens that doesn't focus all colors onto the same point, resulting in *red*,*blue*, or *green* lines around objects.
+In short, this setting gives you an effect that looks like it was shot through a camera lens that doesn't focus all colors onto the same point, resulting in *red* ,*blue*, or *green* lines around objects.
 
 The picture below shows what it looks like. Left = ON, Right = OFF. Note that the game applies this effect very subtly, so you mostly can't even spot it.
 
