@@ -13,7 +13,7 @@ If you play the game in Windowed mode, firstly why? Secondly, resolution now onl
 
 In case you still wanna play fullscreen at lower resolution, you can either lower it (obviously) or check out the **Upscale & Frame Gen** section.
 
-The FPS setting controls the maximum FPS the game can render (duh). Tbh you don't actually need more than 120 FPS in a gacha game like Endfield, but it's up to your preference. If you need more or advanced settings for FPS, check out the [**Advanced Settings**](./advance-tweak.md) guide.
+The FPS setting controls the maximum FPS the game can render (duh). Tbh you don't actually need more than 120 FPS in a gacha game like Endfield, but it's up to your preference. If you need more or advanced settings for FPS, check out the [**Advanced Tweaks**](./advance-tweaks.md) guide.
 
 .
 ## Effect Quality
