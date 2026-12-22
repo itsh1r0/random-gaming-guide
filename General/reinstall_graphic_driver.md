@@ -19,7 +19,7 @@ This guide will help you cleanly reinstall your graphics driver on Windows. This
 ## Which driver version should you use?
 *At the time of writing.*
 - AMD / Intel: Stick with the latest.
-- NVIDIA: **610.88** for the most stability, or **617.42** to avoid issues in some games. Whether it's Game Ready Driver or Studio Driver doesn't really matter once you've already picked an exact version.
+- NVIDIA: **610.88** for the most stability, or **617.42** to avoid issues in some games (both have identical performance, though 617.42 may include some flags for newer games). Whether it's Game Ready Driver or Studio Driver doesn't really matter once you've already picked an exact version.
 
 .
 ## Boot into Safe Mode
